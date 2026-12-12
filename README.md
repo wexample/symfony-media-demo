@@ -1,6 +1,6 @@
 # symfony-media-demo
 
-Version: 3.0.45
+Version: 3.0.46
 
 Demo of symfony-media: the library, and an article picking its cover and its attachments in it
 
