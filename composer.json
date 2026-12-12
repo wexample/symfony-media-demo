@@ -1,7 +1,7 @@
 {
   "name": "wexample/symfony-media-demo",
   "description": "Demo of symfony-media: the library, and an article picking its cover and its attachments in it",
-  "version": "3.0.44",
+  "version": "3.0.45",
   "type": "library",
   "license": "MIT",
   "autoload": {
@@ -17,10 +17,10 @@
   ],
   "require": {
     "php": ">=8.5",
-    "wexample/symfony-design-system": ">=58.0.0",
-    "wexample/symfony-forms": ">=21.0.0",
+    "wexample/symfony-design-system": ">=59.0.0",
+    "wexample/symfony-forms": ">=22.0.0",
     "wexample/symfony-helpers": ">=19.3.0",
-    "wexample/symfony-loader": ">=34.0.0",
+    "wexample/symfony-loader": ">=35.0.0",
     "wexample/symfony-media": ">=9.0.0",
     "wexample/symfony-media-ds": ">=3.0.5"
   },
